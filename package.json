@@ -17,10 +17,10 @@
     "node": ">=20"
   },
   "devDependencies": {
-    "@11ty/eleventy": "3.1.8",
-    "image-size": "2.0.4",
+    "@11ty/eleventy": "3.2.0",
+    "image-size": "2.4.0",
     "js-yaml": "4.3.2",
-    "sharp": "0.35.5",
-    "wrangler": "4.158.0"
+    "sharp": "0.35.6",
+    "wrangler": "4.177.0"
   }
 }
